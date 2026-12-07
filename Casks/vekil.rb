@@ -1,6 +1,6 @@
 cask "vekil" do
-  version "0.16.0"
-  sha256 "e4d015297613ad4d45cae936170047cdb3b2a093bfabb77d561d2d52fdb71dc8"
+  version "0.17.0"
+  sha256 "32f4b8ddd60977bcf01c3451fbe0f5e696ee60be701403a2d0a0fbf8bb99c0a8"
 
   url "https://github.com/sozercan/vekil/releases/download/v#{version}/vekil-macos-arm64.zip"
   name "Vekil"
