@@ -1,6 +1,6 @@
 cask "kaset" do
-  version "0.15.0"
-  sha256 "44be36dfada1d8f5eeca47cac7cc1d7b7410945e2fddced42872afcca881969f"
+  version "0.16.0"
+  sha256 "5dd746f3ccc489fb3c688a27e533d448eb6b2ef795b426c774107abcfd54888e"
 
   url "https://github.com/sozercan/kaset/releases/download/v#{version}/kaset-v#{version}.dmg"
   name "Kaset"
