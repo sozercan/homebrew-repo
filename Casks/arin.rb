@@ -1,6 +1,6 @@
 cask "arin" do
-  version "0.3.0"
-  sha256 "7373c31563396e69a32eb96c8e3b0ba8366f847d25c3130dfcfb414e16a1cd29"
+  version "0.4.0"
+  sha256 "dec62c4f42b2da35d8ada13a12c31aa7477df16765e454c41f02ae4f5ea28741"
 
   url "https://github.com/sozercan/arin/releases/download/v#{version}/arin-v#{version}.dmg"
   name "Arin"
